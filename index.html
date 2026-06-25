@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiarong Xu (ZeeMo), undergraduate at Peking University working across AI, EDA, digital circuits, and computer architecture.">
+  <meta name="color-scheme" content="light dark">
+  <title>Jiarong Xu | ZeeMo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home" data-i18n="brand">Jiarong Xu</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <a class="resume-link" href="assets/Jiarong-Xu-Resume.pdf" target="_blank" rel="noreferrer" data-i18n="navResume">Resume</a>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch color theme">Dark</button>
+        <button class="lang-toggle" type="button" id="lang-toggle" aria-label="Switch language">中文</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="profile-section">
+      <aside class="profile-card" aria-label="Profile">
+        <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Jiarong Xu">
+        <h1 data-i18n="name">Jiarong Xu</h1>
+        <p class="cn-name" data-i18n="cnName">贾镕旭 · ZeeMo</p>
+        <p class="role" data-i18n="role">Undergraduate Student</p>
+        <a class="affiliation" href="https://english.pku.edu.cn/" target="_blank" rel="noreferrer" data-i18n="affiliation">Peking University</a>
+        <div class="profile-links">
+          <a href="mailto:2400010975@stu.pku.edu.cn" aria-label="Email">Email</a>
+          <a href="https://github.com/ZeeMo-PKU" target="_blank" rel="noreferrer" aria-label="GitHub">GitHub</a>
+          <a href="assets/Jiarong-Xu-Resume.pdf" target="_blank" rel="noreferrer" aria-label="Resume" data-i18n="resumeButton">Resume</a>
+        </div>
+      </aside>
+
+      <article class="bio">
+        <p class="eyebrow" data-i18n="eyebrow">AI · EDA · Digital Circuits · Computer Architecture</p>
+        <h2 data-i18n="headline">Building a research path across intelligent tools and hardware systems.</h2>
+        <p data-i18n="bio1">
+          I am an undergraduate student at Peking University, majoring in Physics with a double degree in Economics. My current interests sit at the intersection of LLM training, digital circuits, EDA, and computer architecture.
+        </p>
+        <p data-i18n="bio2">
+          I am especially interested in LLM for RTL: using large language models to support RTL generation, verification, debugging, and hardware design automation workflows.
+        </p>
+
+        <div class="interests">
+          <h3 data-i18n="interestsTitle">Research & Engineering Interests</h3>
+          <ul>
+            <li data-i18n="interest1">LLM-based tools for RTL generation and verification</li>
+            <li data-i18n="interest2">EDA, compiler-guided hardware generation, and SystemVerilog workflows</li>
+            <li data-i18n="interest3">Digital circuits, computer architecture, and AI training systems</li>
+          </ul>
+        </div>
+
+        <div class="status-panel" aria-label="Current focus">
+          <div>
+            <span data-i18n="statusSeekingLabel">Seeking</span>
+            <p data-i18n="statusSeeking">Research or internship opportunities in LLM for RTL, EDA, and compiler-assisted hardware generation.</p>
+          </div>
+          <div>
+            <span data-i18n="statusFocusLabel">Current Focus</span>
+            <p data-i18n="statusFocus">Turning coursework, MyGo experiments, and IC practice into a coherent undergraduate research portfolio.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section-grid" id="highlights">
+      <div class="section-heading">
+        <h2 data-i18n="highlightsTitle">Highlights</h2>
+      </div>
+      <div class="section-content timeline">
+        <div class="timeline-item">
+          <span class="date">2026</span>
+          <p data-i18n="highlight1">Public GitHub profile organized around MyGo, coursework tooling, and academic portfolio projects.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2024 - 2028</span>
+          <p data-i18n="highlight2">Undergraduate study at Peking University, with coursework spanning math foundations, electronic information, data structures, and computer architecture.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date" data-i18n="awardDate">Awards</span>
+          <p data-i18n="highlight3">Peking University Merit Student, top 10% ranking, and provincial second prize in an Olympiad mathematics competition.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-grid" id="projects">
+      <div class="section-heading">
+        <h2 data-i18n="projectsTitle">Selected Projects</h2>
+      </div>
+      <div class="section-content project-list">
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/ZeeMo-PKU/MyGO" target="_blank" rel="noreferrer">MyGO</a></h3>
+            <p data-i18n="projectMygo">A research compiler that lowers subsets of Go into structural MLIR/CIRCT representations and emits SystemVerilog for simulation.</p>
+            <ul class="project-points">
+              <li data-i18n="projectMygoPoint1">Contribution focus: implementation, debugging, documentation, and benchmark-oriented iteration.</li>
+              <li data-i18n="projectMygoPoint2">Best resume signal: connects compiler infrastructure with hardware design automation.</li>
+            </ul>
+          </div>
+          <span class="tag">MLIR · CIRCT · SystemVerilog</span>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/ZeeMo-PKU/mygo-zeemo" target="_blank" rel="noreferrer">mygo-zeemo</a></h3>
+            <p data-i18n="projectZeemo">MyGo DSL and hardware-generation experiments, including SystemVerilog-oriented workflows and project handoff materials.</p>
+            <ul class="project-points">
+              <li data-i18n="projectZeemoPoint1">Shows hands-on familiarity with RTL artifacts and project organization.</li>
+            </ul>
+          </div>
+          <span class="tag">DSL · Hardware · SystemVerilog</span>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/ZeeMo-PKU/coursework-checker" target="_blank" rel="noreferrer">coursework-checker</a></h3>
+            <p data-i18n="projectChecker">A local Blackboard coursework checker for PKU course sites, built with JavaScript and browser automation.</p>
+            <ul class="project-points">
+              <li data-i18n="projectCheckerPoint1">A small practical tool that demonstrates automation taste and user-oriented engineering.</li>
+            </ul>
+          </div>
+          <span class="tag">JavaScript · Playwright · Tooling</span>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/ZeeMo-PKU/pku-coursework-portfolio" target="_blank" rel="noreferrer">pku-coursework-portfolio</a></h3>
+            <p data-i18n="projectPortfolio">A curated portfolio of selected PKU coursework, reports, and academic writing.</p>
+          </div>
+          <span class="tag">Python · Academic Writing</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-grid" id="education">
+      <div class="section-heading">
+        <h2 data-i18n="educationTitle">Education</h2>
+      </div>
+      <div class="section-content two-column">
+        <div>
+          <h3 data-i18n="eduPku">Peking University</h3>
+          <p data-i18n="eduMajor">Physics undergraduate; double degree in Economics. Expected graduation: 2028.</p>
+        </div>
+        <div>
+          <h3 data-i18n="skillsTitle">Skills</h3>
+          <p data-i18n="skillsText">Python, C++, Git, GitHub, VS Code, LaTeX, SystemVerilog-oriented workflows, AI coding tools, and research-oriented technical writing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-grid" id="experience">
+      <div class="section-heading">
+        <h2 data-i18n="experienceTitle">Experience</h2>
+      </div>
+      <div class="section-content">
+        <article class="experience-card">
+          <h3 data-i18n="exp1Title">MyGo Research Project</h3>
+          <p data-i18n="exp1Text">Participated in an open research project related to compiler-based hardware generation, covering requirement decomposition, implementation, debugging, documentation, and version-control workflows.</p>
+        </article>
+        <article class="experience-card">
+          <h3 data-i18n="exp2Title">IC Device and Process Research Practice</h3>
+          <p data-i18n="exp2Text">Participated in undergraduate research practice related to IC device design and fabrication processes at Peking University.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-grid contact-section" id="contact">
+      <div class="section-heading">
+        <h2 data-i18n="contactTitle">Contact</h2>
+      </div>
+      <div class="section-content contact-list">
+        <p><strong>Email:</strong> <a href="mailto:2400010975@stu.pku.edu.cn">2400010975@stu.pku.edu.cn</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/ZeeMo-PKU" target="_blank" rel="noreferrer">github.com/ZeeMo-PKU</a></p>
+        <p><strong data-i18n="resumeLabel">Resume:</strong> <a href="assets/Jiarong-Xu-Resume.pdf" target="_blank" rel="noreferrer" data-i18n="downloadResume">Download PDF</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">© 2026 Jiarong Xu. Built as a bilingual academic resume homepage.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
