@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>贾镕旭 - 公开简历</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    :root {
+      --ink: #17212b;
+      --muted: #536270;
+      --accent: #174e7c;
+      --line: #ccd7e0;
+      --paper: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #edf1f4; }
+    body {
+      color: var(--ink);
+      font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", Arial, sans-serif;
+      font-size: 10.3pt;
+      line-height: 1.43;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 11mm 14mm 10mm;
+      background: var(--paper);
+    }
+    header {
+      display: grid;
+      grid-template-columns: 1fr 26mm;
+      gap: 8mm;
+      align-items: center;
+      padding-bottom: 4mm;
+    }
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Microsoft YaHei", serif;
+      font-size: 22pt;
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    h1 span { margin-left: 7mm; font-size: 13.5pt; font-weight: 500; }
+    .identity { margin: 2.2mm 0 2.6mm; color: var(--accent); font-weight: 700; }
+    .contact { color: var(--muted); font-size: 8.9pt; }
+    .contact span { white-space: nowrap; }
+    .portrait {
+      width: 26mm;
+      height: 26mm;
+      object-fit: cover;
+      border: 1px solid var(--line);
+    }
+    section { margin-top: 2.4mm; }
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+      margin: 0 0 1.8mm;
+      color: var(--accent);
+      font-family: Georgia, "Microsoft YaHei", serif;
+      font-size: 13pt;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+    h2::after {
+      content: "";
+      height: 0.45pt;
+      flex: 1;
+      background: var(--line);
+    }
+    .entry { margin-bottom: 1.8mm; }
+    .entry-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 5mm;
+      align-items: baseline;
+    }
+    h3 { margin: 0; font-size: 10.5pt; line-height: 1.32; }
+    .date { color: var(--muted); font-size: 8.7pt; white-space: nowrap; }
+    .meta { margin: 0.3mm 0 0.7mm; color: var(--muted); font-size: 8.7pt; }
+    ul { margin: 0; padding-left: 4.6mm; }
+    li { margin: 0 0 0.65mm; }
+    .skills {
+      display: grid;
+      grid-template-columns: 24mm 1fr;
+      row-gap: 0.8mm;
+      margin: 0;
+    }
+    .skills dt { font-weight: 700; }
+    .skills dd { margin: 0; }
+    .awards { display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; }
+    .awards p { margin: 0; }
+    @media screen {
+      .page { box-shadow: 0 10px 32px rgba(23, 33, 43, 0.12); }
+    }
+    @media print {
+      html, body { background: var(--paper); }
+      .page { box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>贾镕旭 <span>Jiarong Xu</span></h1>
+        <p class="identity">北京大学 · 集成电路专业 · 电子信息实验班（信班） · 经济学双学位</p>
+        <div class="contact">
+          <span><a href="mailto:2400010975@stu.pku.edu.cn">2400010975@stu.pku.edu.cn</a></span>
+          · <span><a href="https://github.com/ZeeMo-PKU">github.com/ZeeMo-PKU</a></span>
+          · <span><a href="https://zeemo-pku.github.io/">zeemo-pku.github.io</a></span>
+        </div>
+      </div>
+      <img class="portrait" src="../assets/portrait.jpg" alt="贾镕旭">
+    </header>
+
+    <section>
+      <h2>教育背景</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>北京大学 · 集成电路专业 · 电子信息实验班（信班）</h3>
+          <span class="date">2024 - 2028（预计）</span>
+        </div>
+        <div class="meta">课程方向：数字电路、计算机体系结构、数据结构、数学与电子信息基础</div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>北京大学国家发展研究院 · 经济学双学位</h3>
+          <span class="date">2024 - 2028（预计）</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>研究与工程项目</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>MyGO 研究型硬件编译器</h3>
+          <span class="date">2026 - 至今</span>
+        </div>
+        <div class="meta">Go · SSA · MLIR/CIRCT · SystemVerilog</div>
+        <ul>
+          <li>参与从可综合 Go 子集到 Go SSA、自定义 IR、MLIR/CIRCT 和 SystemVerilog 的端到端编译流程，覆盖前端约束、IR 构建与降低、后端生成和调试。</li>
+          <li>实现并验证输出端口规范化：Go DSL 中的 <code>out_</code> 作为输出标记，对外端口移除前缀，同时保留内部变量绑定；初步打通导出常量到模块参数的传递路径。</li>
+          <li>完成 78 个 CVDP case 的全量回放与分阶段问题归因，区分编译器错误、模型生成输入问题和 benchmark 契约问题；最新版编译器快照见<a href="https://github.com/pku-lemonade/MyGO/pull/23">上游 PR #23（评审中）</a>。</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>FiberForge AI</h3>
+          <span class="date">2026</span>
+        </div>
+        <div class="meta">可解释 AI · 工艺推荐 · 显微图像证据</div>
+        <ul>
+          <li>面向 PAN 基碳纤维工艺设计，构建工艺推荐、证据检索与显微图像分析工作流，使模型建议能够关联到实验依据与材料表征。</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>HBF/MFU 体系结构仿真器</h3>
+          <span class="date">2026</span>
+        </div>
+        <div class="meta">性能建模 · 数据流 · 存储系统</div>
+        <ul>
+          <li>构建可配置的矩阵计算架构仿真器，用于分析计算阵列、数据流和存储访问对性能的影响，并输出可复现实验记录。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>科研与实践经历</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>北京大学 · MyGO 研究项目</h3>
+          <span class="date">2026 - 至今</span>
+        </div>
+        <div class="meta">编译器辅助硬件生成</div>
+        <ul>
+          <li>以代码、回归测试和实验报告推进编译器迭代，维护公开研究日志；当前成果为工作树实现与测试验证，尚未表述为正式发布。</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>集成电路器件与工艺科研实践</h3>
+          <span class="date">2025 - 2026</span>
+        </div>
+        <div class="meta">器件设计 · 工艺流程 · 技术报告</div>
+        <ul>
+          <li>参与集成电路器件设计与制备工艺相关本科科研实践，完成资料调研、实验分析与技术写作。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>技能</h2>
+      <dl class="skills">
+        <dt>编程与硬件</dt><dd>Go、Python、C++、SystemVerilog</dd>
+        <dt>编译与验证</dt><dd>Go SSA、MLIR/CIRCT、cocotb、Verilator、Icarus Verilog</dd>
+        <dt>工程工具</dt><dd>Git、Linux、LaTeX、自动化测试与技术文档</dd>
+        <dt>研究兴趣</dt><dd>EDA、硬件编译器、LLM for RTL、计算机体系结构、存算一体</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>荣誉</h2>
+      <div class="awards">
+        <p>北京大学三好学生；学业排名前 10%。</p>
+        <p>奥林匹克数学竞赛省级二等奖。</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

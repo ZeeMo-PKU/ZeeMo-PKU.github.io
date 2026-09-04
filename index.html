@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jiarong Xu (ZeeMo), undergraduate at Peking University working across AI, EDA, digital circuits, and computer architecture.">
+  <meta name="description" content="Jiarong Xu (ZeeMo), an Integrated Circuits undergraduate at Peking University working on EDA, compiler-assisted hardware generation, LLMs for RTL, and computer architecture.">
   <meta name="color-scheme" content="light dark">
   <title>Jiarong Xu | ZeeMo</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,7 +32,7 @@
         <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Jiarong Xu">
         <h1 data-i18n="name">Jiarong Xu</h1>
         <p class="cn-name" data-i18n="cnName">贾镕旭 · ZeeMo</p>
-        <p class="role" data-i18n="role">Undergraduate Student</p>
+        <p class="role" data-i18n="role">Integrated Circuits Undergraduate</p>
         <a class="affiliation" href="https://english.pku.edu.cn/" target="_blank" rel="noreferrer" data-i18n="affiliation">Peking University</a>
         <div class="profile-links">
           <a href="mailto:2400010975@stu.pku.edu.cn" aria-label="Email">Email</a>
@@ -41,32 +42,32 @@
       </aside>
 
       <article class="bio">
-        <p class="eyebrow" data-i18n="eyebrow">AI · EDA · Digital Circuits · Computer Architecture</p>
-        <h2 data-i18n="headline">Building a research path across intelligent tools and hardware systems.</h2>
+        <p class="eyebrow" data-i18n="eyebrow">EDA · Compiler Infrastructure · LLM for RTL · Computer Architecture</p>
+        <h2 data-i18n="headline">Building practical compiler and AI workflows for hardware design.</h2>
         <p data-i18n="bio1">
-          I am an undergraduate student at Peking University, majoring in Physics with a double degree in Economics. My current interests sit at the intersection of LLM training, digital circuits, EDA, and computer architecture.
+          I am an undergraduate at Peking University, majoring in Integrated Circuits in the Electronics and Information Experimental Class (Xin Class) and pursuing a dual degree in Economics.
         </p>
         <p data-i18n="bio2">
-          I am especially interested in LLM for RTL: using large language models to support RTL generation, verification, debugging, and hardware design automation workflows.
+          My current work centers on MyGO, a research compiler that lowers a synthesizable subset of Go through Go SSA, a custom IR, and MLIR/CIRCT to SystemVerilog. I am also exploring LLM-assisted RTL generation, verification, and debugging.
         </p>
 
         <div class="interests">
           <h3 data-i18n="interestsTitle">Research & Engineering Interests</h3>
           <ul>
-            <li data-i18n="interest1">LLM-based tools for RTL generation and verification</li>
-            <li data-i18n="interest2">EDA, compiler-guided hardware generation, and SystemVerilog workflows</li>
-            <li data-i18n="interest3">Digital circuits, computer architecture, and AI training systems</li>
+            <li data-i18n="interest1">EDA and compiler infrastructure for hardware generation</li>
+            <li data-i18n="interest2">LLM-assisted RTL generation, verification, and debugging</li>
+            <li data-i18n="interest3">Digital design, computer architecture, and processing-in-memory</li>
           </ul>
         </div>
 
         <div class="status-panel" aria-label="Current focus">
           <div>
-            <span data-i18n="statusSeekingLabel">Seeking</span>
-            <p data-i18n="statusSeeking">Research or internship opportunities in LLM for RTL, EDA, and compiler-assisted hardware generation.</p>
+            <span data-i18n="statusSeekingLabel">Open To</span>
+            <p data-i18n="statusSeeking">Research and internship opportunities in EDA, hardware compilers, LLM for RTL, and computer architecture.</p>
           </div>
           <div>
             <span data-i18n="statusFocusLabel">Current Focus</span>
-            <p data-i18n="statusFocus">Turning coursework, MyGo experiments, and IC practice into a coherent undergraduate research portfolio.</p>
+            <p data-i18n="statusFocus">Improving MyGO, evaluating it on CVDP, and documenting compiler, input-generation, and benchmark-contract issues separately.</p>
           </div>
         </div>
       </article>
@@ -79,15 +80,15 @@
       <div class="section-content timeline">
         <div class="timeline-item">
           <span class="date">2026</span>
-          <p data-i18n="highlight1">Public GitHub profile organized around MyGo, coursework tooling, and academic portfolio projects.</p>
+          <p data-i18n="highlight1">Contributed the latest MyGO compiler snapshot and evaluated a 78-case CVDP replay with stage-by-stage failure triage.</p>
         </div>
         <div class="timeline-item">
           <span class="date">2024 - 2028</span>
-          <p data-i18n="highlight2">Undergraduate study at Peking University, with coursework spanning math foundations, electronic information, data structures, and computer architecture.</p>
+          <p data-i18n="highlight2">Studying Integrated Circuits in PKU's Electronics and Information Experimental Class (Xin Class), alongside a dual degree in Economics.</p>
         </div>
         <div class="timeline-item">
           <span class="date" data-i18n="awardDate">Awards</span>
-          <p data-i18n="highlight3">Peking University Merit Student, top 10% ranking, and provincial second prize in an Olympiad mathematics competition.</p>
+          <p data-i18n="highlight3">Peking University Merit Student, top 10% academic ranking, and provincial second prize in an Olympiad mathematics competition.</p>
         </div>
       </div>
     </section>
@@ -100,43 +101,45 @@
         <article class="project">
           <div>
             <h3><a href="https://github.com/ZeeMo-PKU/MyGO" target="_blank" rel="noreferrer">MyGO</a></h3>
-            <p data-i18n="projectMygo">A research compiler that lowers subsets of Go into structural MLIR/CIRCT representations and emits SystemVerilog for simulation.</p>
+            <p data-i18n="projectMygo">A research compiler that lowers a synthesizable subset of Go through Go SSA, a custom IR, and MLIR/CIRCT to SystemVerilog.</p>
             <ul class="project-points">
-              <li data-i18n="projectMygoPoint1">Contribution focus: implementation, debugging, documentation, and benchmark-oriented iteration.</li>
-              <li data-i18n="projectMygoPoint2">Best resume signal: connects compiler infrastructure with hardware design automation.</li>
+              <li data-i18n="projectMygoPoint1">Implemented and evaluated output-port normalization and an initial path for module-parameter propagation.</li>
+              <li data-i18n="projectMygoPoint2">Ran and triaged a 78-case CVDP replay; the latest compiler snapshot is under review in upstream PR #23.</li>
             </ul>
           </div>
-          <span class="tag">MLIR · CIRCT · SystemVerilog</span>
+          <span class="tag">Go · MLIR · CIRCT · SystemVerilog</span>
         </article>
 
         <article class="project">
           <div>
-            <h3><a href="https://github.com/ZeeMo-PKU/mygo-zeemo" target="_blank" rel="noreferrer">mygo-zeemo</a></h3>
-            <p data-i18n="projectZeemo">MyGo DSL and hardware-generation experiments, including SystemVerilog-oriented workflows and project handoff materials.</p>
-            <ul class="project-points">
-              <li data-i18n="projectZeemoPoint1">Shows hands-on familiarity with RTL artifacts and project organization.</li>
-            </ul>
+            <h3><a href="https://github.com/ZeeMo-PKU/fiberforge-ai" target="_blank" rel="noreferrer">FiberForge AI</a></h3>
+            <p data-i18n="projectFiberforge">An explainable AI workflow for PAN-based carbon-fiber process recommendations and microscopy evidence analysis.</p>
           </div>
-          <span class="tag">DSL · Hardware · SystemVerilog</span>
+          <span class="tag">AI · Materials · Evidence</span>
         </article>
 
         <article class="project">
           <div>
-            <h3><a href="https://github.com/ZeeMo-PKU/coursework-checker" target="_blank" rel="noreferrer">coursework-checker</a></h3>
-            <p data-i18n="projectChecker">A local Blackboard coursework checker for PKU course sites, built with JavaScript and browser automation.</p>
-            <ul class="project-points">
-              <li data-i18n="projectCheckerPoint1">A small practical tool that demonstrates automation taste and user-oriented engineering.</li>
-            </ul>
+            <h3><a href="https://github.com/ZeeMo-PKU/zhicun-keji-shixi-hbf-mfu-fangzhenqi" target="_blank" rel="noreferrer">HBF/MFU Simulator</a></h3>
+            <p data-i18n="projectSimulator">A configurable performance-modeling project for exploring matrix-compute architecture, dataflow, and memory behavior.</p>
           </div>
-          <span class="tag">JavaScript · Playwright · Tooling</span>
+          <span class="tag">Architecture · Simulation · Modeling</span>
         </article>
 
         <article class="project">
           <div>
-            <h3><a href="https://github.com/ZeeMo-PKU/pku-coursework-portfolio" target="_blank" rel="noreferrer">pku-coursework-portfolio</a></h3>
-            <p data-i18n="projectPortfolio">A curated portfolio of selected PKU coursework, reports, and academic writing.</p>
+            <h3><a href="https://github.com/ZeeMo-PKU/summer-workshop-drone-agent" target="_blank" rel="noreferrer">Drone Agent</a></h3>
+            <p data-i18n="projectDrone">A Jetson-based drone application integrating an onboard SDK with AI-assisted visual perception.</p>
           </div>
-          <span class="tag">Python · Academic Writing</span>
+          <span class="tag">Jetson · Drone SDK · Vision</span>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3><a href="https://github.com/ZeeMo-PKU/research-logbook" target="_blank" rel="noreferrer">Research Logbook</a></h3>
+            <p data-i18n="projectLogbook">A public, date-based record of verified research progress, experiments, problem analysis, and open questions.</p>
+          </div>
+          <span class="tag">Research · Experiments · Documentation</span>
         </article>
       </div>
     </section>
@@ -148,11 +151,11 @@
       <div class="section-content two-column">
         <div>
           <h3 data-i18n="eduPku">Peking University</h3>
-          <p data-i18n="eduMajor">Physics undergraduate; double degree in Economics. Expected graduation: 2028.</p>
+          <p data-i18n="eduMajor">B.S. candidate in Integrated Circuits, Electronics and Information Experimental Class (Xin Class); dual degree candidate in Economics. Expected graduation: 2028.</p>
         </div>
         <div>
           <h3 data-i18n="skillsTitle">Skills</h3>
-          <p data-i18n="skillsText">Python, C++, Git, GitHub, VS Code, LaTeX, SystemVerilog-oriented workflows, AI coding tools, and research-oriented technical writing.</p>
+          <p data-i18n="skillsText">Go, Python, C++, SystemVerilog, MLIR/CIRCT, cocotb, Verilator, Icarus Verilog, Git, Linux, and LaTeX.</p>
         </div>
       </div>
     </section>
@@ -163,12 +166,16 @@
       </div>
       <div class="section-content">
         <article class="experience-card">
-          <h3 data-i18n="exp1Title">MyGo Research Project</h3>
-          <p data-i18n="exp1Text">Participated in an open research project related to compiler-based hardware generation, covering requirement decomposition, implementation, debugging, documentation, and version-control workflows.</p>
+          <h3 data-i18n="exp1Title">MyGO Research Compiler</h3>
+          <p data-i18n="exp1Text">Working across frontend restrictions, IR construction and lowering, MLIR/CIRCT emission, SystemVerilog generation, and benchmark-driven debugging. The latest compiler snapshot is currently under upstream review.</p>
         </article>
         <article class="experience-card">
-          <h3 data-i18n="exp2Title">IC Device and Process Research Practice</h3>
-          <p data-i18n="exp2Text">Participated in undergraduate research practice related to IC device design and fabrication processes at Peking University.</p>
+          <h3 data-i18n="exp2Title">Architecture Modeling Practice</h3>
+          <p data-i18n="exp2Text">Built a configurable simulator for matrix-compute architecture exploration, focusing on performance modeling, dataflow, and memory-system behavior.</p>
+        </article>
+        <article class="experience-card">
+          <h3 data-i18n="exp3Title">IC Device and Process Research Practice</h3>
+          <p data-i18n="exp3Text">Participated in undergraduate research practice related to IC device design and fabrication processes at Peking University.</p>
         </article>
       </div>
     </section>
@@ -186,7 +193,7 @@
   </main>
 
   <footer class="footer">
-    <p data-i18n="footer">© 2026 Jiarong Xu. Built as a bilingual academic resume homepage.</p>
+    <p data-i18n="footer">© 2026 Jiarong Xu. Bilingual academic homepage.</p>
   </footer>
 
   <script src="script.js"></script>
